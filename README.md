@@ -101,7 +101,7 @@ From the release APK, running on a real phone:
 
 | Check | Verdict |
 |---|---|
-| ![Check screen](docs/screenshots/01-check.jpg) | _Verdict card — added as the POCO test continues._ |
+| ![Check screen](docs/screenshots/01-check.jpg) | ![Wrapped SOL verdict: CLEAR 86/100 with per-factor evidence](docs/screenshots/02-verdict-wsol.jpg) |
 
 ## Verified behaviour (proxy, live CoinGecko data, 6 Dec 2026)
 
