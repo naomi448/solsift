@@ -18,7 +18,10 @@
       "typedRoutes": true
     },
     "extra": {
-      "proxyUrl": "https://solsift-proxy.vercel.app"
+      "proxyUrl": "https://solsift-proxy.vercel.app",
+      "eas": {
+        "projectId": "e912ce6e-2a10-4582-997e-f6c061d614b7"
+      }
     },
     "icon": "./assets/images/icon.png",
     "ios": {
