@@ -22,13 +22,22 @@ jobs:
           eas-version: latest
           token: ${{ secrets.EXPO_TOKEN }}
 
+      - name: Verify Expo token
+        run: eas whoami
+
       - name: Install dependencies
         run: npm install --no-audit --no-fund
 
       - name: Build APK on EAS (preview profile)
         run: |
-          eas build --platform android --profile preview --non-interactive --json > build.json 2> build.log
+          eas build --platform android --profile preview --non-interactive --json > build.json
           cat build.json
+
+      - name: Show build output on failure
+        if: failure()
+        run: |
+          echo "--- build.json (if any) ---"
+          if [ -f build.json ]; then cat build.json; fi
 
       - name: Download APK artifact
         run: |
