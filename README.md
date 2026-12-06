@@ -10,6 +10,15 @@ track. SolSift is a new project built from 1 December 2026, scaffolded from the 
 template (`npx solana-mobile@latest create`, `expo-kit-wallet` template: Expo / React Native /
 Solana Kit / Mobile Wallet Adapter). It is a native Android app — not a WebView or wrapped web app.
 
+## Install the APK
+
+**[Download solsift.apk](https://github.com/naomi448/solsift/releases/download/v1.0.0/solsift.apk)**
+(GitHub release v1.0.0, 165.7 MB, package `com.solsift.app`) — open the file on an Android phone and
+allow installs from your browser or files app when asked. The app talks to the live proxy at
+`solsift-proxy.vercel.app`, so token checks work immediately. For the Watchlist wallet flow, any
+Mobile Wallet Adapter wallet works — including the Solana Mobile **Fake Wallet**, which is what the
+demo video uses.
+
 ## What it does
 
 - **Check** — paste a Solana mint address or scan its QR code. The verdict card shows every scoring
