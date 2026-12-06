@@ -24,7 +24,7 @@ resolution. Everything below is already tested working on the phone (6 Dec 2026)
 | 4 | 1:05–1:30 | Back → tap **Just launched** example → its verdict (expected CAUTION/AVOID) | "A token launched minutes ago scores very differently — thin liquidity, young pool, concentrated holders." |
 | 5 | 1:30–2:15 | Watchlist tab → **Connect Wallet** → choose Fake Wallet → approve → **Sign message to unlock** → approve → watchlist opens | "The watchlist is bound to your wallet address. Unlocking it is the only signature SolSift ever asks for — a plain-text message, never a transaction." |
 | 6 | 2:15–2:40 | Add the Wrapped SOL mint → it appears in the list | "Your watchlist lives only on this device, keyed to the address that signed." |
-| 7 | 2:40–2:55 | Settings → History: today's checks listed | "Every check is kept in on-device history." |
+| 7 | 2:40–2:55 | Check tab → scroll down → **Recent checks**: today's checks listed | "Every check is kept in on-device history." |
 | 8 | 2:55–3:00 | Hold on the Check tab | "SolSift. Data by CoinGecko API. Read-only by design." |
 
 Notes: if the phone was unlocked already, the wallet segment can start from a locked state by
