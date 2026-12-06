@@ -1,0 +1,1 @@
+{"description":"SolSift proxy — server-side CoinGecko proxy + Solana RPC cross-check for the SolSift mobile app. The API key never leaves this server.","engines":{"node":">=18"},"name":"solsift-proxy","private":true,"scripts":{"dev":"node server.js","start":"node server.js","test":"node tests/score.test.js"},"type":"commonjs","version":"1.0.0"}
