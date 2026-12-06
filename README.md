@@ -14,7 +14,13 @@ Solana Kit / Mobile Wallet Adapter). It is a native Android app — not a WebVie
 
 **[Download solsift.apk](https://github.com/naomi448/solsift/releases/download/v1.0.0/solsift.apk)**
 (GitHub release v1.0.0, 165.7 MB, package `com.solsift.app`) — open the file on an Android phone and
-allow installs from your browser or files app when asked. The app talks to the live proxy at
+allow installs from your browser or files app when asked.
+
+**Demo video (1:47):** https://drive.google.com/file/d/1bm2IxXL6bz6vnacrq5KMSIjRPdmnHSpb/view —
+a full run on a real phone: Wrapped SOL → CLEAR 86, a just-launched token → AVOID 42, then the
+Fake Wallet connect + sign-message unlocking the watchlist, and the on-device history.
+
+The app talks to the live proxy at
 `solsift-proxy.vercel.app`, so token checks work immediately. For the Watchlist wallet flow, any
 Mobile Wallet Adapter wallet works — including the Solana Mobile **Fake Wallet**, which is what the
 demo video uses.
