@@ -18,7 +18,7 @@
       "typedRoutes": true
     },
     "extra": {
-      "proxyUrl": "http://localhost:8787"
+      "proxyUrl": "https://solsift-proxy.vercel.app"
     },
     "icon": "./assets/images/icon.png",
     "ios": {
