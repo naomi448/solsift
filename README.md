@@ -97,7 +97,11 @@ Local development uses an Expo development client (native modules, no Expo Go):
 
 ## Screenshots
 
-_To be added from the release APK (Check, verdict card, Watchlist unlock, History)._
+From the release APK, running on a real phone:
+
+| Check | Verdict |
+|---|---|
+| ![Check screen](docs/screenshots/01-check.jpg) | _Verdict card — added as the POCO test continues._ |
 
 ## Verified behaviour (proxy, live CoinGecko data, 6 Dec 2026)
 
