@@ -6,6 +6,7 @@ Deadline: Wed 16 Dec 2026 06:59 WIB. Submission target: 15 Dec. The final Earn s
 - Repo: https://github.com/naomi448/solsift
 - APK (release v1.0.0): https://github.com/naomi448/solsift/releases/download/v1.0.0/solsift.apk
 - Live proxy: https://solsift-proxy.vercel.app
+- Demo video (1:47, recorded 6 Dec 2026, link sharing verified open — anyone with the link can view): https://drive.google.com/file/d/1bm2IxXL6bz6vnacrq5KMSIjRPdmnHSpb/view
 - Fake Wallet (official, for the wallet flow): solana-mobile/mobile-wallet-adapter release
   `@solana-mobile/wallet-adapter-mobile@2.3.0`, asset `fakewallet-v1-release.apk`
   (SHA-256 550055426683c88aac246bef442bc8a37fe4986dca0b1ef475337dd7be6746e9 — verified against the
