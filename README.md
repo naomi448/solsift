@@ -101,7 +101,10 @@ From the release APK, running on a real phone:
 
 | Check | Verdict | Watchlist unlocked |
 |---|---|---|
+|---|---|---|
 | ![Check screen](docs/screenshots/01-check.jpg) | ![Wrapped SOL verdict: CLEAR 86/100 with per-factor evidence](docs/screenshots/02-verdict-wsol.jpg) | ![Watchlist unlocked by a wallet signature](docs/screenshots/03-watchlist-unlocked.jpg) |
+
+![History: the Wrapped SOL check, recorded on-device](docs/screenshots/04-history.jpg)
 
 ## Verified behaviour (proxy, live CoinGecko data, 6 Dec 2026)
 
